@@ -1,4 +1,7 @@
-# 🔐 Caesar Cipher (Django Edition)
+# 🔐 Caesar Cipher 
+
+<img width="515" height="521" alt="Screenshot 2026-12-03 152424" src="https://github.com/user-attachments/assets/dd4dbd25-71c2-4512-8427-0044fe1b42ff" />
+
 
 A message encryption and decryption web app built with **Django** as part of my **60-Day Unique Python Projects Challenge**. Users can encode or decode text using a custom shift value while preserving uppercase/lowercase letters, spaces, and punctuation.
 
